@@ -1,0 +1,91 @@
+/* Fondo oscuro elegante */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor centrado */
+.container {
+  text-align: center;
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  width: 80%;
+  max-width: 600px;
+}
+
+/* Títulos */
+h1, h2 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* Formulario */
+form {
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  background: #2c2c2c;
+  color: #e0e0e0;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #6200ea;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #3700b3;
+}
+
+/* Lista de libros */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #2c2c2c;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li strong {
+  color: #bb86fc;
+}
+
+li button {
+  margin-left: 10px;
+  background: #03dac6;
+  color: #000;
+}
+
+li button:hover {
+  background: #018786;
+}
